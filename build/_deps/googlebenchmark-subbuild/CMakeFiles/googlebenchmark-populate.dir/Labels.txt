@@ -1,0 +1,14 @@
+# Target labels
+ googlebenchmark-populate
+# Source files and their labels
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/CMakeFiles/googlebenchmark-populate
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/CMakeFiles/googlebenchmark-populate.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/CMakeFiles/googlebenchmark-populate-complete.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-build.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-configure.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-download.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-install.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-mkdir.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-patch.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-test.rule
+/Users/daniilsuhanov/Documents/laboratorywork3-main/build/_deps/googlebenchmark-subbuild/googlebenchmark-populate-prefix/src/googlebenchmark-populate-stamp/googlebenchmark-populate-update.rule

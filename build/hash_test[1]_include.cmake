@@ -1,0 +1,5 @@
+if(EXISTS "/Users/daniilsuhanov/Documents/laboratorywork3-main/build/hash_test[1]_tests.cmake")
+  include("/Users/daniilsuhanov/Documents/laboratorywork3-main/build/hash_test[1]_tests.cmake")
+else()
+  add_test(hash_test_NOT_BUILT hash_test_NOT_BUILT)
+endif()

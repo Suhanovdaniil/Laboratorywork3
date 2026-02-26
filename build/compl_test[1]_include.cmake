@@ -1,0 +1,5 @@
+if(EXISTS "/Users/daniilsuhanov/Documents/laboratorywork3-main/build/compl_test[1]_tests.cmake")
+  include("/Users/daniilsuhanov/Documents/laboratorywork3-main/build/compl_test[1]_tests.cmake")
+else()
+  add_test(compl_test_NOT_BUILT compl_test_NOT_BUILT)
+endif()
